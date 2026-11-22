@@ -6027,8 +6027,8 @@
         "centerCoordinates": [
             {
                 "coords": [
-                    36.13129080898491,
-                    138.04117534293553
+                    36.14248809490741,
+                    138.04069103835977
                 ]
             }
         ],
@@ -6403,6 +6403,15 @@
                 "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/姨捨SA_善光寺平.jpg"
             },
             {
+                "title": "姨捨の棚田",
+                "coords": [
+                    36.50411944444444,
+                    138.0973972222222
+                ],
+                "date": "2026:11:22 10:14:28",
+                "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/姨捨の棚田.jpg"
+            },
+            {
                 "title": "富士見パノラマリゾート",
                 "coords": [
                     35.91234166666667,
@@ -6563,6 +6572,24 @@
                 ],
                 "date": "2025:05:04 12:17:46",
                 "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/日本三大車窓_姨捨_春.jpg"
+            },
+            {
+                "title": "旧国鉄篠ノ井線廃線敷遊歩道_三五山トンネル",
+                "coords": [
+                    36.36533055555556,
+                    137.93511944444444
+                ],
+                "date": "2026:11:22 11:35:09",
+                "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/旧国鉄篠ノ井線廃線敷遊歩道_三五山トンネル.jpg"
+            },
+            {
+                "title": "旧国鉄篠ノ井線廃線敷遊歩道_漆久保トンネル",
+                "coords": [
+                    36.37938611111111,
+                    137.95994444444443
+                ],
+                "date": "2026:11:22 11:58:35",
+                "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/旧国鉄篠ノ井線廃線敷遊歩道_漆久保トンネル.jpg"
             },
             {
                 "title": "旧開智学校",
@@ -6853,6 +6880,15 @@
                 "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/筑北PA.jpg"
             },
             {
+                "title": "聖湖",
+                "coords": [
+                    36.489444444444445,
+                    138.06565833333335
+                ],
+                "date": "2026:11:22 10:42:30",
+                "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/聖湖.jpg"
+            },
+            {
                 "title": "西浦ダム",
                 "coords": [
                     36.32743333333333,
@@ -6988,6 +7024,15 @@
                 "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/道の駅_白馬.jpg"
             },
             {
+                "title": "道の駅さかきた",
+                "coords": [
+                    36.42621111111111,
+                    138.01185
+                ],
+                "date": "2026:11:22 11:06:21",
+                "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/道の駅さかきた.jpg"
+            },
+            {
                 "title": "鉄道神社",
                 "coords": [
                     35.94529444444444,
@@ -7004,6 +7049,15 @@
                 ],
                 "date": "2025:05:18 13:27:32",
                 "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/鎮神社.jpg"
+            },
+            {
+                "title": "長楽寺",
+                "coords": [
+                    36.504397222222224,
+                    138.09571944444446
+                ],
+                "date": "2026:11:22 09:56:52",
+                "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/長楽寺.jpg"
             },
             {
                 "title": "阿智PA",
