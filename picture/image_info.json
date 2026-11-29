@@ -6027,8 +6027,8 @@
         "centerCoordinates": [
             {
                 "coords": [
-                    36.14248809490741,
-                    138.04069103835977
+                    36.13898269948018,
+                    138.04825994152046
                 ]
             }
         ],
@@ -7031,6 +7031,33 @@
                 ],
                 "date": "2026:11:22 11:06:21",
                 "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/道の駅さかきた.jpg"
+            },
+            {
+                "title": "野辺山宇宙電波観測所_45m電波望遠鏡",
+                "coords": [
+                    35.94398888888889,
+                    138.47196944444445
+                ],
+                "date": "2026:11:29 10:55:50",
+                "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/野辺山宇宙電波観測所_45m電波望遠鏡.jpg"
+            },
+            {
+                "title": "野辺山宇宙電波観測所_ミリ波干渉計",
+                "coords": [
+                    35.941975,
+                    138.47069166666665
+                ],
+                "date": "2026:11:29 10:08:00",
+                "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/野辺山宇宙電波観測所_ミリ波干渉計.jpg"
+            },
+            {
+                "title": "野辺山宇宙電波観測所_電波ヘリオグラフ",
+                "coords": [
+                    35.942077777777776,
+                    138.47369444444445
+                ],
+                "date": "2026:11:29 11:11:32",
+                "photo": "https://raw.githubusercontent.com/kouki-0926/FlaskMathOnHeroku_Images/main/picture/20_長野県/野辺山宇宙電波観測所_電波ヘリオグラフ.jpg"
             },
             {
                 "title": "鉄道神社",
